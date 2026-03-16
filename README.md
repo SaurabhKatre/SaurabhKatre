@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Saurabh Katre
 
-<!--
-**SaurabhKatre/SaurabhKatre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | SQL | Python | Power BI | Tableau | Advanced Excel
 
-Here are some ideas to get you started:
+I turn raw data into accurate, actionable insights that support business and operational decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• 🔍 Strong focus on data cleaning, analysis, and visualization
+• 🧠 SQL | Python | Power BI | DAX | Power Query | MS Excel
+• 📊 Experience with EDA, KPI reporting, and dashboards
+• 💬 Ask me about SQL queries, Power BI dashboards, and data analysis
+
+📫 Email: Saurabhkatre19@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/saurabhkatre
+
+⭐ Exploring data to uncover insights that drive better decisions
